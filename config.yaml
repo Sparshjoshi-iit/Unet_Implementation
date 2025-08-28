@@ -1,0 +1,18 @@
+# Training Hyperparameters
+DEVICE: "cuda"
+BATCH_SIZE: 16
+NUM_EPOCHS: 25
+LEARNING_RATE: 0.0001
+NUM_WORKERS: 4
+PIN_MEMORY: True
+
+# Data Parameters
+IMAGE_HEIGHT: 572 
+IMAGE_WIDTH: 572
+MODEL_PATH: "checkpoints/best_model.pth"
+TRAIN_DATA_PATH: "data/stage1_train"
+VAL_DATA_PATH: "data/stage1_test"
+
+# Model & Script Parameters
+MODEL_PATH: "checkpoints/unet.pth"
+LOAD_MODEL: False
